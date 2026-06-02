@@ -1,0 +1,1 @@
+The Multi-Language Translator with Speech-to-Text is an intelligent application that converts spoken language into text and then translates it into a target language. It helps users communicate easily across different languages using voice input.
